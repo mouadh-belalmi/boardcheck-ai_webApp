@@ -1,4 +1,4 @@
-export const API_BASE_URL = 'http://5.135.231.131';
+export const API_BASE_URL = 'https://api.evicad.com';
 
 export const API_ENDPOINTS = {
   health: '/health',
